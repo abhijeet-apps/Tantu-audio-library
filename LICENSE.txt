@@ -1,0 +1,18 @@
+LICENCE - CC0 1.0 Universal (Public Domain Dedication)
+
+All audio files in this pack were created from scratch by computer synthesis
+(code-generated instruments, drums and effects). They contain no samples,
+recordings, melodies or other material taken from any third party.
+
+The pack is dedicated to the public domain under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+You may copy, modify, distribute, bundle inside apps (free or paid), and use the
+files in personal or commercial videos, all without asking permission and
+without attribution.
+
+The files are provided "as is", without warranty of any kind.
+
+Note: because the tracks are new and not registered with any Content ID system,
+they should not trigger copyright claims. If one of your users ever gets a false
+claim, they can dispute it using this licence.
